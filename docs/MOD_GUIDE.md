@@ -4,9 +4,15 @@ Start Ferutils App before Minecraft. The mod cannot perform market analysis by i
 
 ## Updating
 
-Ferutils 0.10.0 supports Wynntils 4.2.16 and keeps compatibility with 4.2.6 (Fabric, Minecraft 1.21.11).
+Use Wynntils 4.2.22 (Fabric, Minecraft 1.21.11). Minimum version: 4.2.13.
 
-If Minecraft crashes with `LootrunModel.getBeacons()` / `NoSuchMethodError`, close Minecraft, remove the old Ferutils JAR from your profile's `mods` folder, and install `ferutils-0.10.3.jar` from the [latest release](https://github.com/feruram/Ferutils/releases/latest). Keep only one Ferutils JAR. No data reset is needed.
+Replace the old JAR in your profile's `mods` folder with `ferutils-0.10.4.jar` from the [latest release](https://github.com/feruram/Ferutils/releases/latest). Keep only one Ferutils JAR.
+
+## Mount Price
+
+With Item Manager enabled, hover a mount to see its reference price in emeralds. This is not a live market average.
+
+Open **Settings → Mount Price** in Ferutils App. Rows are Primary colors and columns are Accents. Enter whole emeralds without commas, or leave a cell blank to hide its price. Save to apply within a few seconds. Unknown color pairs show no price.
 
 ## Controls
 
