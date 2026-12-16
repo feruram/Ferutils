@@ -6,7 +6,7 @@ Start Ferutils App before Minecraft. The mod cannot perform market analysis by i
 
 Use Wynntils 4.2.22 (Fabric, Minecraft 1.21.11). Minimum version: 4.2.13.
 
-Replace the old JAR in your profile's `mods` folder with `ferutils-0.10.8.jar` from the [latest release](https://github.com/feruram/Ferutils/releases/latest). Keep only one Ferutils JAR.
+Replace the old JAR in your profile's `mods` folder with `ferutils-0.10.9.jar` from the [latest release](https://github.com/feruram/Ferutils/releases/latest). Keep only one Ferutils JAR.
 
 ## Mount Price
 
@@ -16,7 +16,7 @@ Open **Settings → Mount Price**:
 
 - **Estimate table**: set a Wyvern price in emeralds. Blank or zero means sell at the lowest ask. Old Auto cells use the new defaults. Manual prices are preserved.
 - **Popularity weights**: adjust a Primary and Accent independently. Both percentages multiply the table price only. 100% leaves it unchanged.
-- **TM samples**: each cell shows the sample count above the average in emeralds. A zero count shows the adjusted table price instead. Allow a few seconds for sync.
+- **TM samples**: leave the table open and hover different listings in Trade Market results. Counts refresh automatically within a few seconds. Each cell shows the count above the average in emeralds. At zero, it shows the adjusted table price. Repeated views of the same listing do not add samples.
 - **Show table price first**: change tooltip order, then save settings.
 - **Clear TM data**: confirm to remove all recorded mount observations, including other mount types. If Minecraft is closed, the MOD applies the reset on launch. Estimates and weights are unaffected. There is no automatic expiry.
 
