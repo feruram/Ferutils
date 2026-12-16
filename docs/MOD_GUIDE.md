@@ -6,19 +6,19 @@ Start Ferutils App before Minecraft. The mod cannot perform market analysis by i
 
 Use Wynntils 4.2.22 (Fabric, Minecraft 1.21.11). Minimum version: 4.2.13.
 
-Replace the old JAR in your profile's `mods` folder with `ferutils-0.10.12.jar` from the [latest release](https://github.com/feruram/Ferutils/releases/latest). Keep only one Ferutils JAR.
+Replace the old JAR in your profile's `mods` folder with `ferutils-0.10.13.jar` from the [latest release](https://github.com/feruram/Ferutils/releases/latest). Keep only one Ferutils JAR.
 
 ## Mount Price
 
 Only **Wyvern Reins with exactly 240 Potential** contribute to TM counts and averages. Update both App and MOD. Your previous samples are kept separately because their Potential cannot be verified. The new table starts at zero.
 
-Enable Item Manager and hover a mount. **TM avg** is the average asking price of matching Primary and Accent listings you personally viewed. Only hovered Trade Market results count. Identical mount names, types, stats, colors and prices count once. These are not completed sales.
+Enable Item Manager and hover a mount. **TM median** and **avg** show the median and mean asking prices of matching Primary and Accent listings you personally viewed. Only hovered Trade Market results count. Identical mount names, types, stats, colors and prices count once. These are not completed sales.
 
 Open **Settings → Mount Price**:
 
 - **Estimate table**: set a Wyvern price in emeralds. Blank or zero means sell at the lowest ask. Old Auto cells use the new defaults. Manual prices are preserved.
 - **Popularity weights**: adjust a Primary and Accent independently. Both percentages multiply the table price only. 100% leaves it unchanged.
-- **TM samples**: leave the table open and hover different listings in Trade Market results. Counts refresh automatically within a few seconds. Each cell shows the count above the average in emeralds. At zero, it shows the adjusted table price. Repeated views of the same listing do not add samples.
+- **TM samples**: leave the table open and hover different listings in Trade Market results. Counts refresh automatically within a few seconds. Each cell shows the count, median and mean in emeralds, from top to bottom. With zero samples the bottom row shows the adjusted table price instead. Repeated views of the same listing do not add samples.
 - **Show table price first**: change tooltip order, then save settings.
 - **Clear TM data**: confirm to clear the Wyvern 240 samples. If Minecraft is closed, the MOD applies the reset on launch. Estimates and weights are unaffected. There is no automatic expiry.
 
