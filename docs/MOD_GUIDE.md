@@ -6,25 +6,21 @@ Start Ferutils App before Minecraft. The mod cannot perform market analysis by i
 
 Use Wynntils 4.2.22 (Fabric, Minecraft 1.21.11). Minimum version: 4.2.13.
 
-Replace the old JAR in your profile's `mods` folder with `ferutils-0.10.7.jar` from the [latest release](https://github.com/feruram/Ferutils/releases/latest). Keep only one Ferutils JAR.
+Replace the old JAR in your profile's `mods` folder with `ferutils-0.10.8.jar` from the [latest release](https://github.com/feruram/Ferutils/releases/latest). Keep only one Ferutils JAR.
 
 ## Mount Price
 
-With Item Manager enabled, hover a mount to see its reference price in emeralds. This is not a live market average.
+Enable Item Manager and hover a mount. **TM avg** is the average asking price of matching Primary and Accent listings you personally viewed. Only hovered Trade Market results count. Identical mount names, types, stats, colors and prices count once. These are not completed sales.
 
-Open **Settings → Mount Price** in Ferutils App. Rows are Wyvern Primary colors and columns are Accents. Save to apply within a few seconds.
+Open **Settings → Mount Price**:
 
-- Enter whole emeralds without commas for a fixed price. Blank or zero means **Sell at lowest ask**, not a live price lookup.
-- **Auto** is available for Fledge and Hollow. It gives a rough rarity estimate, not a sale price. Based on [Wyvern color frequencies](https://wynncraft.wiki.gg/wiki/Wyverns), Hollow follows Bronze and Fledge falls between Jade and Mystic for the same Accent. Fledge needs both reference prices. Type a number to override Auto.
+- **Estimate table**: set a Wyvern price in emeralds. Blank or zero means sell at the lowest ask. Old Auto cells use the new defaults. Manual prices are preserved.
+- **Popularity weights**: adjust a Primary and Accent independently. Both percentages multiply the table price only. 100% leaves it unchanged.
+- **TM samples**: each cell shows the sample count above the average in emeralds. A zero count shows the adjusted table price instead. Allow a few seconds for sync.
+- **Show table price first**: change tooltip order, then save settings.
+- **Clear TM data**: confirm to remove all recorded mount observations, including other mount types. If Minecraft is closed, the MOD applies the reset on launch. Estimates and weights are unaffected. There is no automatic expiry.
 
-**7d observed avg** shows the average asking price and sample count for the same Primary and Accent across mount types. Hover listings in Trade Market results to add samples. No click is needed. Only listings whose tooltips appear are recorded, not the entire page. Identical names, types, stats, colors and prices count once, even if two sellers list identical mounts. This is not a sale price or a market-wide estimate.
-
-In **Settings → Mount Price**, both options start on:
-
-- **Last 7 days only** excludes older observations without deleting them. Turn it off to include all saved observations.
-- **Show table price first** places the reference price above the observed average. Turn it off to see the average first. If only one price is available, you still see it.
-
-Save to apply. To clear local samples, close Minecraft and delete `config/ferutils-mount-market.json` in your Minecraft profile.
+Fledge and Hollow defaults are rough estimates informed by named Wynnventory listings, not verified color matches or measured popularity. They do not add samples to your TM data.
 
 ## Controls
 
