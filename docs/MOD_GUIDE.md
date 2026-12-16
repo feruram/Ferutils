@@ -6,7 +6,7 @@ Start Ferutils App before Minecraft. The mod cannot perform market analysis by i
 
 Use Wynntils 4.2.22 (Fabric, Minecraft 1.21.11). Minimum version: 4.2.13.
 
-Replace the old JAR in your profile's `mods` folder with `ferutils-0.10.5.jar` from the [latest release](https://github.com/feruram/Ferutils/releases/latest). Keep only one Ferutils JAR.
+Replace the old JAR in your profile's `mods` folder with `ferutils-0.10.6.jar` from the [latest release](https://github.com/feruram/Ferutils/releases/latest). Keep only one Ferutils JAR.
 
 ## Mount Price
 
@@ -16,7 +16,12 @@ Open **Settings → Mount Price** in Ferutils App. Rows are Primary colors and c
 
 **7d observed avg** shows the average asking price and sample count for the same Primary and Accent across mount types. Hover listings in Trade Market results to add samples. No click is needed. Only listings whose tooltips appear are recorded, not the entire page. Identical names, types, stats, colors and prices count once, even if two sellers list identical mounts. This is not a sale price or a market-wide estimate.
 
-Samples stay on your PC for seven days. To clear them, close Minecraft and delete `config/ferutils-mount-market.json` in your Minecraft profile.
+In **Settings → Mount Price**, both options start on:
+
+- **Last 7 days only** excludes older observations without deleting them. Turn it off to include all saved observations.
+- **Show table price first** places the reference price above the observed average. Turn it off to see the average first. If only one price is available, you still see it.
+
+Save to apply. To clear local samples, close Minecraft and delete `config/ferutils-mount-market.json` in your Minecraft profile.
 
 ## Controls
 
