@@ -15,7 +15,20 @@
 1. Start `FerutilsApp.exe`.
 2. Wait for `MOD ○ Waiting`, then launch Minecraft.
 3. Confirm that the status changes to `MOD ● Connected`.
-4. Select `Lootrun`, `Item Manager`, or `Settings`.
+4. Select `Lootrun`, `Item Manager`, `Mount Manager`, or `Settings`.
+
+## Mount Manager
+
+- **Feeding**: hover Wyvern Reins, then check Gen. The suggested generation is approximate until you link the parents. Select a registered Wyvern to pause live tracking. Use **Live hover** to resume.
+- Hold the gear registration key (default **Left Alt**) over a slot to add a Wyvern. Each registration creates a separate entry, even for identical hatchlings. Give each one a short name.
+- **Update an existing Wyvern**: select it, hover its reins in the Feeder, click **Import hover**, verify the values, then **Save changes**. You can also enter values manually. If Max is missing, the planner waits for confirmation. Fresh Gen 0 Wyverns with 240 Potential use 30 per stat as a starting assumption.
+- **Fewest types** favors fewer different materials in the target tier. Turn it off to minimize units first. Follow the steps in order. Ride to the indicated level in at least one stat when prompted.
+- **Breeding**: select A and B, then **Pair**. Prefer the same generation and Primary, with a small Limit gap. Feed both to Max and train one to Max. After breeding in game, register the child, select the pair and choose **Link child**. The parents remain in the history but no longer count toward supplies.
+- **Mount Prices**: [edit estimates or inspect TM samples](MOD_GUIDE.md#mount-prices). Only 240 Potential Wyverns contribute to TM statistics.
+
+The Gen 0–4 plan starts with Hearty Kibble I (10 per fresh Wyvern). Later tiers use Ingot, Gem, Plank, Paper and String. The final target is 1,280 Potential; [Golden Blend](https://wynncraft.wiki.gg/wiki/Golden_Blend) adds 8 per feeding and takes one day each. No automatic feeding or breeding.
+
+Back up `mounts.json` separately from the gear database.
 
 ## Lootrun
 

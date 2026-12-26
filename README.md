@@ -2,7 +2,7 @@
 
 Ferutils is a Windows companion app and Fabric mod for Wynncraft.
 
-Latest version: **0.10.13**
+Latest version: **0.11.0**
 
 ## Features
 
@@ -12,6 +12,7 @@ Latest version: **0.10.13**
 - Role-based comparison with owned gear
 - Inventory organization with ID differences and reference copies
 - Ingredient market prices
+- [Mount Manager](docs/APP_GUIDE.md#mount-manager): Wyvern feeding plans, breeding pairs and prices
 - Lootrun tracking and recommendations
 - Selectable Lootrun strategy files or local AI models
 - Automatic Minecraft-to-app synchronization
@@ -28,7 +29,7 @@ Python, a Java development kit, and mod compilation are not required.
 ## Install
 
 1. Open the [latest release](https://github.com/feruram/Ferutils/releases/latest).
-2. Download `FerutilsApp-0.10.13-windows-x64.zip` and `ferutils-0.10.13.jar`.
+2. Download `FerutilsApp-0.11.0-windows-x64.zip` and `ferutils-0.11.0.jar`.
 3. Extract the App ZIP and start `FerutilsApp.exe`.
 4. Place the mod jar in `%appdata%\.minecraft\mods`. Remove an older Mynntils or Ferutils jar first.
 5. Start the App, then launch Minecraft.
