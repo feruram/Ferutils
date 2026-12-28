@@ -24,6 +24,8 @@
 - Hold the gear registration key (default **Left Alt**) over a slot to add a Wyvern. Each registration creates a separate entry, even for identical hatchlings. Give each one a short name.
 - **Update an existing Wyvern**: hover its reins in the Feeder first, then select the registered Wyvern, click **Import hover**, verify the values and **Save changes**. Fresh Gen 0 Wyverns with 240 Potential use 30 per stat as a starting assumption.
 - **Fewest types** favors fewer different materials in the target tier. Turn it off to minimize units first. Follow the steps in order. Ride to the indicated level in at least one stat when prompted.
+- **Base feeding time** excludes riding, powerups and time already elapsed. The planner orders the selected materials to shorten feeding at low Limits. At a rounded-up average Limit of 20 or higher, ordinary materials all take six hours. At 11, the [feeding table](https://wynncraft.wiki.gg/wiki/Mounts#Feeding_Time) has no entry, so the estimate uses a range between neighboring tiers.
+- **Gen 0: use crafting materials** switches Gen 0 plans and supply totals from Hearty Kibble I to level 10 materials. Leave it off for the default Kibble plan.
 - **Breeding**: select A and B, then **Pair**. Prefer the same generation and Primary, with a small Limit gap. Feed both to Max and train one to Max. After breeding in game, register the child, select the pair and choose **Link child**. The parents remain in the history but no longer count toward supplies.
 - **Mount Prices**: [edit estimates or inspect TM samples](MOD_GUIDE.md#mount-prices). Only 240 Potential Wyverns contribute to TM statistics.
 
