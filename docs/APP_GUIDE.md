@@ -19,9 +19,10 @@
 
 ## Mount Manager
 
-- **Feeding**: hover Wyvern Reins, then check Gen. The suggested generation is approximate until you link the parents. Select a registered Wyvern to pause live tracking. Use **Live hover** to resume.
+- **Feeding**: hover Wyvern Reins to preview a plan without registering. Check Gen; it is approximate until you link the parents. If Max is missing, hover the reins in the Feeder or enter the values.
+- **Recent hovers**: click any of the last three distinct previews. History is temporary and does not add mounts to the stable. New hovers update the plan automatically unless you have unsaved edits.
 - Hold the gear registration key (default **Left Alt**) over a slot to add a Wyvern. Each registration creates a separate entry, even for identical hatchlings. Give each one a short name.
-- **Update an existing Wyvern**: select it, hover its reins in the Feeder, click **Import hover**, verify the values, then **Save changes**. You can also enter values manually. If Max is missing, the planner waits for confirmation. Fresh Gen 0 Wyverns with 240 Potential use 30 per stat as a starting assumption.
+- **Update an existing Wyvern**: hover its reins in the Feeder first, then select the registered Wyvern, click **Import hover**, verify the values and **Save changes**. Fresh Gen 0 Wyverns with 240 Potential use 30 per stat as a starting assumption.
 - **Fewest types** favors fewer different materials in the target tier. Turn it off to minimize units first. Follow the steps in order. Ride to the indicated level in at least one stat when prompted.
 - **Breeding**: select A and B, then **Pair**. Prefer the same generation and Primary, with a small Limit gap. Feed both to Max and train one to Max. After breeding in game, register the child, select the pair and choose **Link child**. The parents remain in the history but no longer count toward supplies.
 - **Mount Prices**: [edit estimates or inspect TM samples](MOD_GUIDE.md#mount-prices). Only 240 Potential Wyverns contribute to TM statistics.
