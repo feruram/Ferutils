@@ -33,10 +33,10 @@
 | Generation | Target Current in one stat | Materials |
 | --- | --- | --- |
 | 0 | None | Hearty Kibble I × 10 per fresh Wyvern |
-| 1 | 50 | Silver, Jungle, Rye |
-| 2 | 80 | Diamond, Pine, Rice |
-| 3 | 100 | Voidstone, Sky, Hemp |
-| 4 | 115 | Cinnabar, Redwood, Heather |
+| 1 | 30 | Sandstone, Acacia, Malt |
+| 2 | 50 | Silver, Jungle, Rye |
+| 3 | 80 | Diamond, Pine, Rice |
+| 4 | 100 | Voidstone, Sky, Hemp |
 
 Quantities depend on each stat's remaining Limit gap. Stop feeding when all Limits reach Max. For Gen 4, reach 1,280 Potential with [Golden Blend](https://wynncraft.wiki.gg/wiki/Golden_Blend) if needed, finish feeding, then train all stats to Max. Ferutils does not feed or breed mounts automatically.
 

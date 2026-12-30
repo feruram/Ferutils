@@ -6,7 +6,7 @@ Start Ferutils App before Minecraft. The mod cannot perform market analysis by i
 
 Use Wynntils 4.2.22 (Fabric, Minecraft 1.21.11). Minimum version: 4.2.13.
 
-Replace the old JAR in your profile's `mods` folder with `ferutils-0.11.3.jar` from the [latest release](https://github.com/feruram/Ferutils/releases/latest). Keep only one Ferutils JAR.
+Replace the old JAR in your profile's `mods` folder with `ferutils-0.11.4.jar` from the [latest release](https://github.com/feruram/Ferutils/releases/latest). Keep only one Ferutils JAR.
 
 ## Mount Prices
 
