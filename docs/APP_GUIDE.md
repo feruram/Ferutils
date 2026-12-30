@@ -23,13 +23,22 @@
 - **Recent hovers**: click any of the last three distinct previews. History is temporary and does not add mounts to the stable. New hovers update the plan automatically unless you have unsaved edits.
 - Hold the gear registration key (default **Left Alt**) over a slot to add a Wyvern. Each registration creates a separate entry, even for identical hatchlings. Give each one a short name.
 - **Update an existing Wyvern**: hover its reins in the Feeder first, then select the registered Wyvern, click **Import hover**, verify the values and **Save changes**. Fresh Gen 0 Wyverns with 240 Potential use 30 per stat as a starting assumption.
-- **Fewest types** favors fewer different materials in the target tier. Turn it off to minimize units first. Follow the steps in order. Ride to the indicated level in at least one stat when prompted.
+- **Feeding order**: follow the steps from top to bottom. A ride step names one stat to train. If no Limit is high enough, feed the listed materials first.
+- **Fewest types** is off by default. Turn it on to use fewer different materials, even if you need more units.
 - **Base feeding time** excludes riding, powerups and time already elapsed. The planner orders the selected materials to shorten feeding at low Limits. At a rounded-up average Limit of 20 or higher, ordinary materials all take six hours. At 11, the [feeding table](https://wynncraft.wiki.gg/wiki/Mounts#Feeding_Time) has no entry, so the estimate uses a range between neighboring tiers.
 - **Gen 0: use crafting materials** switches Gen 0 plans and supply totals from Hearty Kibble I to level 10 materials. Leave it off for the default Kibble plan.
-- **Breeding**: select A and B, then **Pair**. Prefer the same generation and Primary, with a small Limit gap. Feed both to Max and train one to Max. After breeding in game, register the child, select the pair and choose **Link child**. The parents remain in the history but no longer count toward supplies.
+- **Breeding**: select A and B, then **Pair**. Prefer the same generation and Primary, with a small Limit gap. Feed both to Max. Fully train A unless B is already fully trained. After breeding in game, register the child, select the pair and choose **Link child**. The parents remain in the history but no longer count toward supplies.
 - **Mount Prices**: [edit estimates or inspect TM samples](MOD_GUIDE.md#mount-prices). Only 240 Potential Wyverns contribute to TM statistics.
 
-The Gen 0–4 plan starts with Hearty Kibble I (10 per fresh Wyvern). Later tiers use Ingot, Gem, Plank, Paper and String. The final target is 1,280 Potential; [Golden Blend](https://wynncraft.wiki.gg/wiki/Golden_Blend) adds 8 per feeding and takes one day each. No automatic feeding or breeding.
+| Generation | Target Current in one stat | Materials |
+| --- | --- | --- |
+| 0 | None | Hearty Kibble I × 10 per fresh Wyvern |
+| 1 | 50 | Silver, Jungle, Rye |
+| 2 | 80 | Diamond, Pine, Rice |
+| 3 | 100 | Voidstone, Sky, Hemp |
+| 4 | 115 | Cinnabar, Redwood, Heather |
+
+Quantities depend on each stat's remaining Limit gap. Stop feeding when all Limits reach Max. For Gen 4, reach 1,280 Potential with [Golden Blend](https://wynncraft.wiki.gg/wiki/Golden_Blend) if needed, finish feeding, then train all stats to Max. Ferutils does not feed or breed mounts automatically.
 
 Back up `mounts.json` separately from the gear database.
 
